@@ -1,5 +1,5 @@
 {
-  "appId": "com.macedonianimperium.clipsworker",
+  "appId": "com.justneich.clipsworker",
   "productName": "Clips Worker",
   "directories": {
     "output": "output/desktop-worker/dist"

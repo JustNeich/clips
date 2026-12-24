@@ -598,3 +598,7 @@ cp .env.example .env.local
   - если `Caption provider = OpenRouter API`, дополнительно нужен проверенный OpenRouter API key и model.
 - Количество комментариев зависит от того, что реально отдаёт источник/экстрактор `yt-dlp`.
 - Используйте только контент, на который у вас есть права.
+
+### Desktop distribution
+
+New Clips Worker builds use `com.justneich.clipsworker`. To distribute an update to an existing installation with a different bundle identifier, keep the installed identifier through the electron-builder `--config.appId` override. Verify that the update uses the same macOS permissions and local profile before distributing it.
