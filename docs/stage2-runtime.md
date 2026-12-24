@@ -276,28 +276,28 @@ Quick regenerate теперь следует тем же принципам, ч�
 
 Runtime:
 
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-runner.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/viral-shorts-worker/service.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-quick-regenerate.ts`
+- `lib/stage2-runner.ts`
+- `lib/viral-shorts-worker/service.ts`
+- `lib/stage2-quick-regenerate.ts`
 
 Config and routing:
 
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-worker-profile.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-caption-provider.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-codex-executor.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/workspace-codex-models.ts`
+- `lib/stage2-worker-profile.ts`
+- `lib/stage2-caption-provider.ts`
+- `lib/stage2-codex-executor.ts`
+- `lib/workspace-codex-models.ts`
 
 Persistence and API:
 
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/chat-history.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/app/api/channels/route.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/app/api/channels/[id]/route.ts`
+- `lib/chat-history.ts`
+- `app/api/channels/route.ts`
+- `app/api/channels/[id]/route.ts`
 
 UI:
 
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/app/components/ChannelManager.tsx`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/app/components/ChannelManagerStage2Tab.tsx`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/app/components/ChannelOnboardingWizard.tsx`
+- `app/components/ChannelManager.tsx`
+- `app/components/ChannelManagerStage2Tab.tsx`
+- `app/components/ChannelOnboardingWizard.tsx`
 
 ## 10. Non-goals right now
 

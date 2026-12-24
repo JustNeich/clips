@@ -24,9 +24,9 @@ test("buildRefreshPlan resolves the sibling Mind repo by default", () => {
   const plan = buildRefreshPlan({
     env: {},
     homeDir: "/Users/op",
-    repoRoot: "/work/Macedonian Imperium/clips automations",
+    repoRoot: "/work/projects/clips automations",
   });
-  assert.equal(plan.mindRoot, "/work/Macedonian Imperium/Mind");
+  assert.equal(plan.mindRoot, "/work/projects/Mind");
   assert.equal(plan.launchdEnvPath, "/Users/op/.codex/environments/mind-market-launchd.env.sh");
   assert.match(plan.laneCommand, /--cohort young/);
   assert.match(plan.laneCommand, new RegExp(`--max-staleness-minutes ${DEFAULT_MAX_STALENESS_MINUTES}`));

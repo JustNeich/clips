@@ -49,7 +49,7 @@ stops and reports rather than editing blind.
 
 ## 2. Repo structure (safe-to-edit vs generated)
 
-- **Repo root:** `/Users/neichyabazhi/Documents/Macedonian Imperium/clips automations`
+- **Repo root:** `git rev-parse --show-toplevel`
   (the worker's `sandbox_root` / `target_repo`; must match the registry). Git
   remote `git@github.com:JustNeich/clips.git`, branch `main`.
 - **Frontend / pages / components:** `app/` (Next.js App Router) — page routes

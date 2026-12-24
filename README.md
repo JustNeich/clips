@@ -39,7 +39,7 @@
   - exact-time toggle больше не сбрасывается сам при клике, `Опубликовать сейчас` требует явного подтверждения вторым нажатием, а desktop inspector скроллится независимо от страницы;
   - фоновые refresh-и и same-chat live hydration после render/save/publication actions больше не перетягивают пользователя на Step 1/2 поверх его ручного выбора;
   - publication routes возвращают typed mutation errors (`code` + `field`), поэтому form-level и field-level ошибки показываются в правильном месте.
-- Offline montage learning export описан в [`docs/montage-learning.md`](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/montage-learning.md): v2 собирает `source_raw -> template_naive -> final_edited` и причинные `causal_edits`, а не просто копирует crop/focus/zoom параметры.
+- Offline montage learning export описан в [`docs/montage-learning.md`](docs/montage-learning.md): v2 собирает `source_raw -> template_naive -> final_edited` и причинные `causal_edits`, а не просто копирует crop/focus/zoom параметры.
 
 ## 1. Установка зависимостей проекта
 
@@ -156,7 +156,7 @@ npm run dev
     - owner-created MCP tokens can read the same redacted flow data through `npm run mcp:flows` with `CLIPS_APP_URL` and `CLIPS_MCP_TOKEN`;
     - MCP write operations live on a separate control server, `npm run mcp:control`, and require an explicit `control:write` token scope; existing `flow:read` tokens remain read-only and are not upgraded automatically;
     - approved MacBook/Mac mini agent owner access uses `npm run mcp:owner` plus a full-scope machine credential from `/api/admin/mcp-machines`; this avoids recurring short-lived token creation while keeping revoke/audit/rotation visibility;
-    - machine health checks live in `npm run macmini:healthcheck`; persistent Clips MCP plus Git/Render deployment setup is documented in [`docs/macmini-owner-mcp.md`](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/macmini-owner-mcp.md);
+    - machine health checks live in `npm run macmini:healthcheck`; persistent Clips MCP plus Git/Render deployment setup is documented in [`docs/macmini-owner-mcp.md`](docs/macmini-owner-mcp.md);
     - redaction keeps prompts/model/provider/input/output diagnostics visible while removing API keys, cookies, OAuth/session/lease tokens, token hashes, encrypted credential blobs, passwords, and client secrets;
     - deleted videos are retained as compact audit facts: channel/publication/title/actor/time/remote-delete result, not a full generation trace;
   - worker rollout is fail-closed:
@@ -235,9 +235,9 @@ npm run stage2-worker
 - Запрещено менять поведение так, чтобы текст “выпадал” за границы секции или появлялись несоразмерные вертикальные gaps.
 
 Подробный guide по интеграции и калибровке новых Stage 3 шаблонов:
-- [docs/stage3-template-integration.md](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/stage3-template-integration.md)
+- [docs/stage3-template-integration.md](docs/stage3-template-integration.md)
 
-Подробный rollout-гайд: [docs/stage3-local-worker.md](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/stage3-local-worker.md)
+Подробный rollout-гайд: [docs/stage3-local-worker.md](docs/stage3-local-worker.md)
 
 ## Stage 3 local worker
 
@@ -395,7 +395,7 @@ Channel-specific mapping теперь задается через `Stage 2` в C
 - При этом около 25% option space всегда остаётся exploratory, чтобы канал мог эволюционировать.
 
 Подробная документация по новому learning layer:
-- [docs/stage2-channel-learning.md](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/stage2-channel-learning.md)
+- [docs/stage2-channel-learning.md](docs/stage2-channel-learning.md)
 
 Primary Stage 2 control surface:
 - owner редактирует workspace-wide defaults через `Default settings`;
@@ -443,7 +443,7 @@ Publishing / YouTube queue:
 - YouTube publishing может быть разнесён по нескольким Google OAuth projects: канал сохраняет `oauthClientKey`, подключается и обновляет refresh token через выбранный project, а audit events фиксируют project key/label/number для будущего quota accounting.
 
 Подробная документация по текущей Stage 2 архитектуре:
-- [docs/stage2-runtime.md](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/stage2-runtime.md)
+- [docs/stage2-runtime.md](docs/stage2-runtime.md)
 
 ## Переменные окружения (опционально)
 

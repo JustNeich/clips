@@ -3,7 +3,7 @@
 ## Источники
 
 - `browser-verified`: owner, manager, redactor, redactor_limited walkthrough в изолированной среде
-- `code-verified`: [`lib/acl.ts`](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/acl.ts), [`lib/team-store.ts`](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/team-store.ts), [`lib/auth/guards.ts`](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/auth/guards.ts), [`lib/channel-edit-permissions.ts`](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/channel-edit-permissions.ts)
+- `code-verified`: [`lib/acl.ts`](../../lib/acl.ts), [`lib/team-store.ts`](../../lib/team-store.ts), [`lib/auth/guards.ts`](../../lib/auth/guards.ts), [`lib/channel-edit-permissions.ts`](../../lib/channel-edit-permissions.ts)
 - `db-verified`: cloned SQLite data и seeded role accounts
 
 `channel_connector` намеренно не добавлен в operator-колонки ниже: эта роль не является ещё одним режимом основного приложения. Для неё действует отдельная fail-closed граница, описанная ниже.

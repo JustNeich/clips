@@ -119,7 +119,7 @@ Runtime по-прежнему различает:
 
 ## 7. Relevant files
 
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-caption-provider.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-codex-executor.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/workspace-codex-models.ts`
-- `/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage2-runner.ts`
+- `lib/stage2-caption-provider.ts`
+- `lib/stage2-codex-executor.ts`
+- `lib/workspace-codex-models.ts`
+- `lib/stage2-runner.ts`

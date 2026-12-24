@@ -91,7 +91,7 @@ hosted preview/render и вспомогательные subprocess-задачи 
 
 `PUBLIC_APP_ORIGIN` нужен только если прокси/рантайм подставляет во внутренние запросы адрес вида `0.0.0.0` вместо публичного домена.
 
-Эти значения уже добавлены в [render.yaml](/Users/neich/Documents/Macedonian Imperium/clips automations/render.yaml), но их нужно реально задеплоить.
+Эти значения уже добавлены в [render.yaml](../render.yaml), но их нужно реально задеплоить.
 
 После деплоя owner должен дополнительно проверить workspace default:
 

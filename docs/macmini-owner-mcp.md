@@ -78,7 +78,7 @@ npm run mcp:owner
 Run on the selected production machine after enrollment:
 
 ```bash
-cd "/Users/neichyabazhi/Documents/Macedonian Imperium/clips automations"
+cd "$(git rev-parse --show-toplevel)"
 npm run macmini:healthcheck
 ```
 

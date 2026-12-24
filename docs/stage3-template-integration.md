@@ -38,7 +38,7 @@
 ## 2. Каноническая геометрия ScienceCard
 
 Для всей ScienceCard-семьи канонической базой считается repo-backed spec:
-- [design/templates/science-card-v1/figma-spec.json](/Users/neich/Documents/Macedonian Imperium/clips automations/design/templates/science-card-v1/figma-spec.json)
+- [design/templates/science-card-v1/figma-spec.json](../design/templates/science-card-v1/figma-spec.json)
 
 Базовые значения:
 
@@ -129,7 +129,7 @@ Runtime invariant:
 - `fallback`
 
 Source of truth:
-- [lib/stage3-background-mode.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-background-mode.ts)
+- [lib/stage3-background-mode.ts](../lib/stage3-background-mode.ts)
 
 Это означает:
 - встроенный backdrop шаблона не должен безусловно побеждать всё остальное;
@@ -231,7 +231,7 @@ Radius никогда нельзя “наследовать по привычк
 - заведите отдельный asset
 
 Для `science-card-v7` и `hedges-of-honor-v1` это уже сделано через:
-- [public/stage3-template-badges/honor-verified-badge.svg](/Users/neich/Documents/Macedonian Imperium/clips automations/public/stage3-template-badges/honor-verified-badge.svg)
+- [public/stage3-template-badges/honor-verified-badge.svg](../public/stage3-template-badges/honor-verified-badge.svg)
 
 И ещё один важный урок:
 - слишком маленький `nameCheckGap` делает badge “прилипшим” к имени;
@@ -292,7 +292,7 @@ Template Road может подключать пользовательские f
 ## 10. Какие файлы за что отвечают
 
 ### Конфиг шаблона
-- [lib/stage3-template.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-template.ts)
+- [lib/stage3-template.ts](../lib/stage3-template.ts)
 
 Там живёт:
 - card geometry/runtime config;
@@ -304,7 +304,7 @@ Template Road может подключать пользовательские f
 - template identity.
 
 ### Канонический renderer
-- [lib/template-scene.tsx](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/template-scene.tsx)
+- [lib/template-scene.tsx](../lib/template-scene.tsx)
 
 Там живёт:
 - реальная вложенность слоёв;
@@ -322,8 +322,8 @@ Template Road может подключать пользовательские f
 Используется как reference/contract-level описание геометрии.
 
 ### Registry и runtime backdrop
-- [lib/stage3-template-registry.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-template-registry.ts)
-- [lib/stage3-template-runtime.tsx](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-template-runtime.tsx)
+- [lib/stage3-template-registry.ts](../lib/stage3-template-registry.ts)
+- [lib/stage3-template-runtime.tsx](../lib/stage3-template-runtime.tsx)
 
 Здесь определяется:
 - есть ли built-in backdrop;
@@ -331,10 +331,10 @@ Template Road может подключать пользовательские f
 - как template представлен в UI/preview runtime.
 
 ### Background mode
-- [lib/stage3-background-mode.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-background-mode.ts)
+- [lib/stage3-background-mode.ts](../lib/stage3-background-mode.ts)
 
 ### Template Lab / calibration workflow
-- [docs/stage3-template-lab.md](/Users/neich/Documents/Macedonian Imperium/clips automations/docs/stage3-template-lab.md)
+- [docs/stage3-template-lab.md](stage3-template-lab.md)
 
 ## 11. Checklist при добавлении нового шаблона
 
@@ -353,10 +353,10 @@ Template Road может подключать пользовательские f
 - badge style.
 
 3. Добавить template config:
-- [lib/stage3-template.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-template.ts)
+- [lib/stage3-template.ts](../lib/stage3-template.ts)
 
 4. Добавить template registry/runtime metadata:
-- [lib/stage3-template-registry.ts](/Users/neich/Documents/Macedonian Imperium/clips automations/lib/stage3-template-registry.ts)
+- [lib/stage3-template-registry.ts](../lib/stage3-template-registry.ts)
 
 5. Добавить built-in assets, если нужны:
 - backdrop
